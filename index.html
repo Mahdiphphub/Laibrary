@@ -1,0 +1,24 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>گدام کتاب</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#173f66">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap">
+<style>
+:root{--bg:#eef2f6;--card:#fff;--ink:#152433;--mut:#5d6d7e;--blue:#173f66;--line:#cfd9e4;--red:#b3261e;--amber:#8a5a00;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a25;--card:#182635;--ink:#e8eff6;--mut:#9db0c3;--blue:#3d7ab5;--line:#2c4056;--red:#ff8a80;--amber:#ffcb66}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Vazirmatn,Tahoma,sans-serif;padding-bottom:90px}
+header{position:sticky;top:0;background:var(--blue);padding:10px 12px;z-index:2}main,header>div{max-width:700px;margin:auto}main{padding:0 12px 0 34px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button{font:inherit;border:0;border-radius:10px;padding:8px 14px;background:var(--blue);color:#fff;min-height:44px}button.s{background:none;color:var(--ink);border:1px solid var(--line)}
+.f{display:flex;gap:6px;margin-top:8px;overflow:auto}.f button{white-space:nowrap;background:#ffffff22}.f .on{background:#fff;color:#173f66}
+h2{margin:14px 0 4px;color:var(--mut);font-size:1rem;scroll-margin-top:130px}
+.r{display:flex;gap:10px;align-items:center;background:var(--card);padding:10px;border-bottom:1px solid var(--line)}.r>div{flex:1;min-width:0}.r b{display:block}.r small{color:var(--mut)}.p{font-size:1.2rem;font-weight:700;white-space:nowrap}
+.low{color:var(--amber)!important}.out{color:var(--red)!important}
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}nav button{flex:1;padding:6px}
+#az{position:fixed;left:2px;top:140px;bottom:90px;display:flex;flex-direction:column;overflow:auto;font-size:11px}#az a{padding:0 9px;color:var(--mut)}
+dialog{width:min(94vw,460px);border:0;border-radius:16px;background:var(--card);color:var(--ink);padding:16px}dialog::backdrop{background:#0008}label{display:block;margin-top:8px}.a{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}.a button{flex:1}
+#toast{position:fixed;bottom:90px;inset-inline:12px;background:#152433;color:#fff;border-radius:12px;padding:8px 12px;display:none;justify-content:space-between;align-items:center;z-index:3}
+</style>
+<header><div><input id="q" type="search" placeholder="نام کتاب یا جنس را بنویسید" aria-label="جستجو"><div class="f" id="filters"></div></div></header>
+<main id="list"></main><div id="az"></div><div id="toast"></div><dialog id="d"></dialog>
+<nav><button onclick="edit()">جنس نو</button><button onclick="file.click()">وارد کردن بل</button><button onclick="report()">گزارش</button><button onclick="settings()">تنظیمات</button></nav>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script src="app.js"></script></html>
